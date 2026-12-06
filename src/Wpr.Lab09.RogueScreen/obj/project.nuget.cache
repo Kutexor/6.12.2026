@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "1EWm52TKiFw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\s37357\\warp_lab09_template-main\\warp_lab09_template-main\\src\\Wpr.Lab09.RogueScreen\\Wpr.Lab09.RogueScreen.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\s37357\\.nuget\\packages\\csvhelper\\33.0.1\\csvhelper.33.0.1.nupkg.sha512",
+    "C:\\Users\\s37357\\.nuget\\packages\\spectre.console\\0.49.1\\spectre.console.0.49.1.nupkg.sha512"
+  ],
+  "logs": []
+}
