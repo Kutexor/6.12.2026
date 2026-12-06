@@ -107,7 +107,7 @@ var enemyCards = monsters
     })
     .ToList();
 
-AnsiConsole.Write(enemyCards[0]);
+AnsiConsole.Write(enemyCards[Random.Shared.Next(enemyCards.Count)]);
 
 static string ReadRequired(string prompt)
 {

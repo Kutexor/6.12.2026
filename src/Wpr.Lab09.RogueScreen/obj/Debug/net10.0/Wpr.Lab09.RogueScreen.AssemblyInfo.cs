@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Wpr.Lab09.RogueScreen")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8f9114622a2233541191b59de938b7dc74debccc")]
 [assembly: System.Reflection.AssemblyProductAttribute("Wpr.Lab09.RogueScreen")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Wpr.Lab09.RogueScreen")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

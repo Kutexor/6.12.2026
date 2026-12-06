@@ -48,3 +48,4 @@ C:\Users\s37357\warp_lab09_template-main\warp_lab09_template-main\src\Wpr.Lab09.
 C:\Users\s37357\warp_lab09_template-main\warp_lab09_template-main\src\Wpr.Lab09.RogueScreen\obj\Debug\net10.0\Wpr.Lab09.RogueScreen.csproj.AssemblyReference.cache
 C:\Users\s37357\warp_lab09_template-main\warp_lab09_template-main\src\Wpr.Lab09.RogueScreen\obj\Debug\net10.0\Wpr.Lab0.3A15E6E8.Up2Date
 C:\Users\s37357\warp_lab09_template-main\warp_lab09_template-main\src\Wpr.Lab09.RogueScreen\bin\Debug\net10.0\CsvHelper.dll
+C:\Users\s37357\warp_lab09_template-main\warp_lab09_template-main\src\Wpr.Lab09.RogueScreen\obj\Debug\net10.0\Wpr.Lab09.RogueScreen.sourcelink.json
